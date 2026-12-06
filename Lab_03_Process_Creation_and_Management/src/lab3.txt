@@ -1,0 +1,4 @@
+Welcome os lab3.
+lab3 exec() demo file.
+child process is reading this file using cat.
+process image replaced successfully.

@@ -1,0 +1,3 @@
+skip this line using lseek.
+read this section from the middle.
+end of source file.
